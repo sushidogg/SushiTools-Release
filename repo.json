@@ -3,8 +3,8 @@
     "Author": "sushidogg",
     "Name": "SushiTools",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.23.0.0",
-    "Description": "All-in-one tools: ventures, market listing and undercutting (AetherMarket built in), gil and income tracking, squadron missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
+    "AssemblyVersion": "2.24.0.0",
+    "Description": "All-in-one tools: ventures, market prices and sales tracking, shopping lists, gil and income tracking, squadron and Grand Company missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
       "retainer",
@@ -31,7 +31,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797917174,
-    "Changelog": "2.23.0\n- New: Shopping. Make a list and find the cheapest worlds and NPC shops. Save lists for later, or right-click an item to Add to cart.\n- New: While Away (in Tells). A card with what you missed: tells, sales, ventures and who logged on.\n- New: Memory (in Free Company). Anniversaries, new members and who you haven't seen lately. Notes on members are in Giveaway, Members.\n- Tells: read once and it clears on all your accounts. Show one character or all of them.\n- Giveaway: nightly totals, winner emotes per character and custom pass messages.\n- Early Access replaces the Friends code. Your code still works.\n- Fixes for Housing prices, playlist order, FC actions and Recruit showing on items."
+    "LastUpdate": 1797955765,
+    "Changelog": "2.24.0\n- New: GC Missions. See today's supply and provisioning missions with EXP, what you own and what they cost, then turn them all in with one click.\n- Shopping: copy a ReMakePlace layout to your list, dyes included.\n- Shopping: items you own count, even after you place them in your house.\n- Shopping: search any item. If gil can't buy it, see how to get it.\n- Shopping: NPC coordinates. Click to flag them on your map.\n- Shopping: New list and Remove list buttons.\n- Squadron: Keep squadrons active sends idle squads out again (needs AutoRetainer multi mode).\n- Market: price checks no longer stall on items nobody else is selling.\n- Shorter, clearer wording, and a few new jokes."
   }
 ]
