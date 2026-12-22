@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiTools",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.22.0.0",
+    "AssemblyVersion": "2.23.0.0",
     "Description": "All-in-one tools: ventures, market listing and undercutting (AetherMarket built in), gil and income tracking, squadron missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -31,7 +31,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797694271,
-    "Changelog": "2.22.0\n- Housing: Save this layout saves any house or apartment you're in as a ReMakePlace layout (furnishings, dyes, walls, floors, lights, interior style, walls on blank partitions), with a shopping list and an Interior Market Value from Universalis. Pick the folder; it's remembered.\n- Friends code (Settings): unlocks Save this layout and the Market's undercutting, auto listing and Flags. Shows a PREMIUM badge.\n- Market: 'Check prices' with a clearer summary.\n- Giveaway: 'Trades go to pool' per character and 'Chest gil goes to pool' per FC, both on the main page. Auto-roll line also shows in the cog's settings.\n- Fix: Housing cards no longer fall off the bottom of the page."
+    "LastUpdate": 1797917174,
+    "Changelog": "2.23.0\n- New: Shopping. Make a list and find the cheapest worlds and NPC shops. Save lists for later, or right-click an item to Add to cart.\n- New: While Away (in Tells). A card with what you missed: tells, sales, ventures and who logged on.\n- New: Memory (in Free Company). Anniversaries, new members and who you haven't seen lately. Notes on members are in Giveaway, Members.\n- Tells: read once and it clears on all your accounts. Show one character or all of them.\n- Giveaway: nightly totals, winner emotes per character and custom pass messages.\n- Early Access replaces the Friends code. Your code still works.\n- Fixes for Housing prices, playlist order, FC actions and Recruit showing on items."
   }
 ]
