@@ -1,9 +1,9 @@
 [
   {
     "Author": "sushidogg",
-    "Name": "SushiTools",
+    "Name": "SushiBox",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.24.0.0",
+    "AssemblyVersion": "2.25.0.0",
     "Description": "All-in-one tools: ventures, market prices and sales tracking, shopping lists, gil and income tracking, squadron and Grand Company missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -31,7 +31,7 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1797955765,
-    "Changelog": "2.24.0\n- New: GC Missions. See today's supply and provisioning missions with EXP, what you own and what they cost, then turn them all in with one click.\n- Shopping: copy a ReMakePlace layout to your list, dyes included.\n- Shopping: items you own count, even after you place them in your house.\n- Shopping: search any item. If gil can't buy it, see how to get it.\n- Shopping: NPC coordinates. Click to flag them on your map.\n- Shopping: New list and Remove list buttons.\n- Squadron: Keep squadrons active sends idle squads out again (needs AutoRetainer multi mode).\n- Market: price checks no longer stall on items nobody else is selling.\n- Shorter, clearer wording, and a few new jokes."
+    "LastUpdate": 1798084204,
+    "Changelog": "2.25.0\n- SushiTools is now SushiBox. Your settings stay as they are.\n- New look: every page has its own 3D scene. You can turn them off in Settings.\n- New: moving menu backgrounds, with a strength slider.\n- New: put your FC crest on the Free Company banner.\n- New: open SushiBox on login.\n- Free Company: a stock limit for FC actions, and primed wheels can be converted for your schedule.\n- Fixed: the screen jumping while you type in the Shopping search."
   }
 ]

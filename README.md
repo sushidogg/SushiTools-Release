@@ -1,4 +1,6 @@
-# SushiTools
+# SushiBox
+
+*Formerly SushiTools.*
 
 *Everything but chopsticks.* A Dalamud plugin for FINAL FANTASY XIV. Open it with `/sushi`.
 
@@ -10,7 +12,7 @@
    ```
    https://raw.githubusercontent.com/sushidogg/SushiTools-Release/main/repo.json
    ```
-3. Type `/xlplugins`, search for **SushiTools**, and click **Install**.
+3. Type `/xlplugins`, search for **SushiBox**, and click **Install**.
 
 Updates arrive in `/xlplugins` like any other plugin.
 
