@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiBox",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.26.1.0",
+    "AssemblyVersion": "2.26.2.0",
     "Description": "All-in-one tools: ventures, market prices and sales tracking, shopping lists, gil and income tracking, squadron and Grand Company missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -25,13 +25,13 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/sushidogg/SushiTools-Release",
     "IconUrl": "https://raw.githubusercontent.com/sushidogg/SushiTools-Release/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.1/latest.zip",
+    "DownloadLinkInstall": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.2/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798133003,
-    "Changelog": "2.26.1\n- New: Go to the FC house when a wheel is primed (Free Company > Wheel stand). Off by default, needs Lifestream and vnavmesh.\n- Wheel stand: the timer is closer to the game's and no longer resets when you open the stand.\n- Wheel stand: tries again if the stand doesn't open, instead of leaving a slot empty.\n- Fixed: wheel counts right after a refill.\n- Fixed: \"Artisan is crafting\" showing while logging in."
+    "LastUpdate": 1798138499,
+    "Changelog": "2.26.2\n- New: Prizes won in Giveaway > History. See every prize each player has won, with charts and item pictures. Hold Ctrl and click a prize to remove it.\n- New: Copy for Discord in Winners and Prizes won. Posts your giveaway ranks, and what everyone won.\n- Giveaway: the History page has big buttons now, and a chart for each night.\n- Giveaway: giveaways are backed up every day.\n- Free Company: one Members list with join dates, last seen, wins and your notes. It used to be a tab in Giveaway.\n- Fixed: older giveaways showed up in every free company. Each one has its own history now."
   }
 ]
