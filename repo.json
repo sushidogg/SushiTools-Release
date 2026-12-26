@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiBox",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.26.2.0",
+    "AssemblyVersion": "2.26.3.0",
     "Description": "All-in-one tools: ventures, market prices and sales tracking, shopping lists, gil and income tracking, squadron and Grand Company missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -25,13 +25,13 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/sushidogg/SushiTools-Release",
     "IconUrl": "https://raw.githubusercontent.com/sushidogg/SushiTools-Release/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.2/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.2/latest.zip",
-    "DownloadLinkTesting": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.2/latest.zip",
+    "DownloadLinkInstall": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.3/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.3/latest.zip",
+    "DownloadLinkTesting": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.3/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798138499,
-    "Changelog": "2.26.2\n- New: Prizes won in Giveaway > History. See every prize each player has won, with charts and item pictures. Hold Ctrl and click a prize to remove it.\n- New: Copy for Discord in Winners and Prizes won. Posts your giveaway ranks, and what everyone won.\n- Giveaway: the History page has big buttons now, and a chart for each night.\n- Giveaway: giveaways are backed up every day.\n- Free Company: one Members list with join dates, last seen, wins and your notes. It used to be a tab in Giveaway.\n- Fixed: older giveaways showed up in every free company. Each one has its own history now."
+    "LastUpdate": 1798263828,
+    "Changelog": "2.26.3\n- New: Practice run in Giveaway. Test with your own prize pool, and nothing counts in winners, prizes or history.\n- New: Combine items in the donation pool, like a gear set. One winner gets all of it.\n- New: a thank-you message after the last prize, with jackpots, winners and donors filled in. Set it up in Giveaway > Settings > Announcements.\n- New: click a donation's name to change the item, and check the pool against the FC chest.\n- Giveaway: players can pass before the winner is picked, and take it back.\n- Housing: a message when the character you're on can't bid, and why.\n- Fixed: scheduled FC actions could be skipped because the stock list was out of date.\n- Fixed: some chest donations got the wrong item name or were missed.\n- Fixed: an item could be missing from the start message when a prize had several."
   }
 ]
