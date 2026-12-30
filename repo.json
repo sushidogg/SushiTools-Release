@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiBox",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.26.3.0",
+    "AssemblyVersion": "2.26.4.0",
     "Description": "All-in-one tools: ventures, market prices and sales tracking, shopping lists, gil and income tracking, squadron and Grand Company missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -25,13 +25,13 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/sushidogg/SushiTools-Release",
     "IconUrl": "https://raw.githubusercontent.com/sushidogg/SushiTools-Release/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.3/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.3/latest.zip",
-    "DownloadLinkTesting": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.3/latest.zip",
+    "DownloadLinkInstall": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.4/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.4/latest.zip",
+    "DownloadLinkTesting": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.4/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798263828,
-    "Changelog": "2.26.3\n- New: Practice run in Giveaway. Test with your own prize pool, and nothing counts in winners, prizes or history.\n- New: Combine items in the donation pool, like a gear set. One winner gets all of it.\n- New: a thank-you message after the last prize, with jackpots, winners and donors filled in. Set it up in Giveaway > Settings > Announcements.\n- New: click a donation's name to change the item, and check the pool against the FC chest.\n- Giveaway: players can pass before the winner is picked, and take it back.\n- Housing: a message when the character you're on can't bid, and why.\n- Fixed: scheduled FC actions could be skipped because the stock list was out of date.\n- Fixed: some chest donations got the wrong item name or were missed.\n- Fixed: an item could be missing from the start message when a prize had several."
+    "LastUpdate": 1798605652,
+    "Changelog": "2.26.4\n- Giveaway hosts: only approved hosts can run giveaways for a free company. The FC leader can always host. Anyone else needs a host code, which the leader makes in Giveaway > Settings > Hosts.\n- Giveaway: send your donation pool to another host, and load theirs.\n- Giveaway: the giveaway number shows on the page, and there's a message when nobody hits the jackpot.\n- Market: a simpler page, with your sales and net worth on Overview.\n- Free Company: Members, Joined and Left are on one page. Sort by date joined, last seen or rank.\n- Free Company: alerts when someone joins or applies, and when a member reaches 30, 90 or 180 days.\n- Recruit: keeps track of declined invites, and waits before asking the same person again.\n- Housing: PaissaDB is no longer used. Plots now come from your own ward scans and the signs you open, shared between your accounts. Scan every district with All, or open the PaissaDB website with a button.\n- GC Missions: an option to continue when your seals are full.\n- Fixed: people who had just joined the FC could show as left.\n- Fixed: high quality prizes weren't added to the trade.\n- Fixed: Recruit options showed up when right-clicking furniture."
   }
 ]
