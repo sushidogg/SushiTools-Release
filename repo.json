@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiBox",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.26.4.0",
+    "AssemblyVersion": "2.26.5.0",
     "Description": "All-in-one tools: ventures, market prices and sales tracking, shopping lists, gil and income tracking, squadron and Grand Company missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -25,13 +25,13 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/sushidogg/SushiTools-Release",
     "IconUrl": "https://raw.githubusercontent.com/sushidogg/SushiTools-Release/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.4/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.4/latest.zip",
-    "DownloadLinkTesting": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.4/latest.zip",
+    "DownloadLinkInstall": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.5/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.5/latest.zip",
+    "DownloadLinkTesting": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.5/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798605652,
-    "Changelog": "2.26.4\n- Giveaway hosts: only approved hosts can run giveaways for a free company. The FC leader can always host. Anyone else needs a host code, which the leader makes in Giveaway > Settings > Hosts.\n- Giveaway: send your donation pool to another host, and load theirs.\n- Giveaway: the giveaway number shows on the page, and there's a message when nobody hits the jackpot.\n- Market: a simpler page, with your sales and net worth on Overview.\n- Free Company: Members, Joined and Left are on one page. Sort by date joined, last seen or rank.\n- Free Company: alerts when someone joins or applies, and when a member reaches 30, 90 or 180 days.\n- Recruit: keeps track of declined invites, and waits before asking the same person again.\n- Housing: PaissaDB is no longer used. Plots now come from your own ward scans and the signs you open, shared between your accounts. Scan every district with All, or open the PaissaDB website with a button.\n- GC Missions: an option to continue when your seals are full.\n- Fixed: people who had just joined the FC could show as left.\n- Fixed: high quality prizes weren't added to the trade.\n- Fixed: Recruit options showed up when right-clicking furniture."
+    "LastUpdate": 1798737959,
+    "Changelog": "2.26.5\n- New Duty page: roll on loot automatically (Need, Greed or Pass), commend a player at the end of a duty, and leave a duty with one button. /sushi leave works too. Rolling and commending are off until you turn them on.\n- vnavmesh is being replaced by MappingTheRealm. SushiBox now works with either one.\n- Free Company: Members shows each member's max level jobs and rank icon. Pick join dates from a calendar, and send the member list to another officer with Export and Import.\n- Free Company: reached milestones are bright green, and members who left are shown in red.\n- Recruit: set separate waits for no response and for declined invites.\n- Giveaway: mark prizes as HQ with one click. Open the donation tab of the FC chest and it's filled in for you.\n- Giveaway: the winning rule and jackpot are at the top, next to the giveaway number. Announce prize count is there too.\n- While You Were Away: add nicknames to watch for.\n- Shopping: copy only the missing furnishings from a ReMakePlace layout.\n- Fixed: the wheel timer didn't always show.\n- Fixed: clicking a prize's name in the donation pool did nothing."
   }
 ]
