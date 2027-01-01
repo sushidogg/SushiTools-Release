@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiBox",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.26.7.0",
+    "AssemblyVersion": "2.26.8.0",
     "Description": "All-in-one tools: ventures, market prices and sales tracking, shopping lists, gil and income tracking, squadron and Grand Company missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -25,13 +25,13 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/sushidogg/SushiTools-Release",
     "IconUrl": "https://raw.githubusercontent.com/sushidogg/SushiTools-Release/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.7/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.7/latest.zip",
-    "DownloadLinkTesting": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.7/latest.zip",
+    "DownloadLinkInstall": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.8/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.8/latest.zip",
+    "DownloadLinkTesting": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.8/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798828926,
-    "Changelog": "2.26.7\n- Free Company: new Chat activity list under Members. See how many messages each member sends in FC chat and how many days they were active. Only the counts are saved, never what was said.\n- Free Company: an alert when a member adds private chambers to the FC house, with a button to congratulate them. Also shown in While You Were Away.\n- Recruit: former members can't be invited by accident. Turn off \"Don't invite former members\" to invite them again.\n- SushiBox now keeps its own log for two weeks, which makes problems easier to track down.\n- Other fixes and improvements."
+    "LastUpdate": 1798832606,
+    "Changelog": "2.26.8\n- Crafting Log: \"Add materials\" puts a recipe's materials on your shopping list. Set how many crafts you want, and choose whether to include crystals. You can turn it off in the Shopping settings."
   }
 ]
