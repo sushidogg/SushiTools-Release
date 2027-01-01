@@ -3,7 +3,7 @@
     "Author": "sushidogg",
     "Name": "SushiBox",
     "InternalName": "RetainerHub",
-    "AssemblyVersion": "2.26.5.0",
+    "AssemblyVersion": "2.26.6.0",
     "Description": "All-in-one tools: ventures, market prices and sales tracking, shopping lists, gil and income tracking, squadron and Grand Company missions, Free Company chest history, housing lottery and furnishing placement, and a full giveaway host with a donation pool. /sushi to open.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -25,13 +25,13 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/sushidogg/SushiTools-Release",
     "IconUrl": "https://raw.githubusercontent.com/sushidogg/SushiTools-Release/main/icon.png",
-    "DownloadLinkInstall": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.5/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.5/latest.zip",
-    "DownloadLinkTesting": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.5/latest.zip",
+    "DownloadLinkInstall": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.6/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.6/latest.zip",
+    "DownloadLinkTesting": "https://github.com/sushidogg/SushiTools-Release/releases/download/v2.26.6/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798737959,
-    "Changelog": "2.26.5\n- New Duty page: roll on loot automatically (Need, Greed or Pass), commend a player at the end of a duty, and leave a duty with one button. /sushi leave works too. Rolling and commending are off until you turn them on.\n- vnavmesh is being replaced by MappingTheRealm. SushiBox now works with either one.\n- Free Company: Members shows each member's max level jobs and rank icon. Pick join dates from a calendar, and send the member list to another officer with Export and Import.\n- Free Company: reached milestones are bright green, and members who left are shown in red.\n- Recruit: set separate waits for no response and for declined invites.\n- Giveaway: mark prizes as HQ with one click. Open the donation tab of the FC chest and it's filled in for you.\n- Giveaway: the winning rule and jackpot are at the top, next to the giveaway number. Announce prize count is there too.\n- While You Were Away: add nicknames to watch for.\n- Shopping: copy only the missing furnishings from a ReMakePlace layout.\n- Fixed: the wheel timer didn't always show.\n- Fixed: clicking a prize's name in the donation pool did nothing."
+    "LastUpdate": 1798781280,
+    "Changelog": "2.26.6\n- Fixed: walking could stop working after you turned vnavmesh off, with a message that MappingTheRealm isn't installed.\n- Fixed: standing at a summoning bell no longer needs a walking plugin.\n- Squadron: fixed the first dungeon after loading stopping with a \"SushiBox was reloaded\" message. Run until 5 cleared now carries on.\n- Market: items that can't be sold, such as an outfit on a mannequin, now say \"Not for sale\" and are no longer checked for prices.\n- Housing: Place all only shows when the Indoor Furnishings window is open.\n- Other fixes and improvements."
   }
 ]
